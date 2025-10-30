@@ -1125,6 +1125,7 @@ def generate_location_model_diagnostic(
         return (
             lazy_df.select(grouping_columns + [variable, origin_zone_variable])
             .filter(pl.col(variable) > 0)
+            .with_columns(pl.col([variable, origin_zone_variable]).cast(pl.Int64))
             .join(
                 scenario_outputs["skims"].select(
                     "origin", "destination", skims_variable

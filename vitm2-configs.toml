@@ -1,3 +1,7 @@
+# Before using the dashboard, need to use run the following python scripts:
+# - input_converter.py:             for converting skims.omx to skims.parquet 
+# - compute_total_enrolment.py:     creating new column in final_land_use.parquet that sums primary/secondary/tertiary enrolments
+
 [dashboard]
 title = "VITM2 ActivitySim dashboard"
 
